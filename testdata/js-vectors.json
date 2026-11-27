@@ -1,0 +1,630 @@
+{
+  "source": "https://github.com/mapbox/pixelmatch",
+  "sourceSHA256": "5b8583627704b4e1fe4fea472c283c8ca03d10ae4c94e5e029ea3b271a998ee6",
+  "vectors": [
+    {
+      "name": "identical-fast-path",
+      "width": 5,
+      "height": 4,
+      "left": "PUZZ/xO32P8Vtxr/NslF/1tahP+kZHr/q2Yg/7vFCf9NIJP/DFzs/8669/8MXMb/CDbc/y1I3//A8Ln/J3aX/5JpQP+edAz/wiMJ/7Fmlf8=",
+      "right": "PUZZ/xO32P8Vtxr/NslF/1tahP+kZHr/q2Yg/7vFCf9NIJP/DFzs/8669/8MXMb/CDbc/y1I3//A8Ln/J3aX/5JpQP+edAz/wiMJ/7Fmlf8=",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 0,
+        "diffPixels": 0,
+        "aaExcludedCount": 0,
+        "comparedPixels": 20,
+        "ignoredPixels": 0,
+        "output": "//////////////////////////////////////////////////////////////////////////////////////////////////////////8=",
+        "mask": "AAAAAAAAAAAAAAAAAAAAAAAAAAA="
+      }
+    },
+    {
+      "name": "opaque-threshold-default",
+      "width": 5,
+      "height": 4,
+      "left": "PV0J/xxhmP+Eopz/RT30/1ZOv/8bi37/90nR/0txG/9rkSz/0SuK/2Ti7v+nwrL/4wnC/1IDwv9PflT/J9tV/97Ecv96gdT/jYwA/0G0Ov8=",
+      "right": "PV0J/xxhmP+Eopz/RT30/1ZOv/8bi37/90nR/0txG/9rkSz/0SuK/2Ti7v//////4wnC/1IDwv9PflT/J9tV/97Ecv96gdT/jYwA/0G0Ov8=",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 1,
+        "diffPixels": 1,
+        "aaExcludedCount": 0,
+        "comparedPixels": 20,
+        "ignoredPixels": 0,
+        "output": "////////////////////////////////////////////////////////////AAD///////////////////////////////////////////8=",
+        "mask": "AAAAAAAAAAAAAAABAAAAAAAAAAA="
+      }
+    },
+    {
+      "name": "threshold-zero-black-white",
+      "width": 4,
+      "height": 4,
+      "left": "AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/w==",
+      "right": "/////wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/w==",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 1,
+        "diffPixels": 1,
+        "aaExcludedCount": 0,
+        "comparedPixels": 16,
+        "ignoredPixels": 0,
+        "output": "/wAA/////////////////////////////////////////////////////////////////////////////////w==",
+        "mask": "AQAAAAAAAAAAAAAAAAAAAA=="
+      }
+    },
+    {
+      "name": "threshold-one-black-white",
+      "width": 4,
+      "height": 4,
+      "left": "AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/w==",
+      "right": "/////wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/w==",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 1,
+        "diffPixels": 1,
+        "aaExcludedCount": 0,
+        "comparedPixels": 16,
+        "ignoredPixels": 0,
+        "output": "/wAA/////////////////////////////////////////////////////////////////////////////////w==",
+        "mask": "AQAAAAAAAAAAAAAAAAAAAA=="
+      }
+    },
+    {
+      "name": "transparent-checkerboard",
+      "width": 6,
+      "height": 5,
+      "left": "Pi4ycWFSZeEwyVMeIN/NTeyhp0QJXHnAeouRuHUYrkeZHFYAmG/YpJvEWIDDJW4DjPQtN/Xdrz+vVnQIv5Qjt0kZi513OPOxt0UJz7hAD07gKA6hN2MnEenLYdLlV3DzQXth9F+gNwT+ZMAdtnNNo4c2EiB7oz1F",
+      "right": "PkbiewsS08uz2MfNGtMHxBOl8ye67CXTmPwrfEW2RW+Qt7vsdEG+yVeo5w9eJdTB2E5eEwKleqin5sKtZSMj35zBRdg95J81Eu9NYC8aESKjPC5Cm1TqzoR49N33Iv7lYhE67cAloD/cARJc71XYV4YGAN4Or56P",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 28,
+        "diffPixels": 28,
+        "aaExcludedCount": 0,
+        "comparedPixels": 30,
+        "ignoredPixels": 0,
+        "output": "/wAA//8AAP//AAD//wAA////////AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA////////AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD/",
+        "mask": "AQEBAQABAQEBAQEBAQEBAQEBAQABAQEBAQEBAQEB"
+      }
+    },
+    {
+      "name": "transparent-white-background",
+      "width": 6,
+      "height": 5,
+      "left": "Pi4ycWFSZeEwyVMeIN/NTeyhp0QJXHnAeouRuHUYrkeZHFYAmG/YpJvEWIDDJW4DjPQtN/Xdrz+vVnQIv5Qjt0kZi513OPOxt0UJz7hAD07gKA6hN2MnEenLYdLlV3DzQXth9F+gNwT+ZMAdtnNNo4c2EiB7oz1F",
+      "right": "PkbiewsS08uz2MfNGtMHxBOl8ye67CXTmPwrfEW2RW+Qt7vsdEG+yVeo5w9eJdTB2E5eEwKleqin5sKtZSMj35zBRdg95J81Eu9NYC8aESKjPC5Cm1TqzoR49N33Iv7lYhE67cAloD/cARJc71XYV4YGAN4Or56P",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": false
+      },
+      "expected": {
+        "mismatchCount": 28,
+        "diffPixels": 28,
+        "aaExcludedCount": 0,
+        "comparedPixels": 30,
+        "ignoredPixels": 0,
+        "output": "/wAA//8AAP//AAD//wAA////////AAD//wAA//8AAP//AAD//wAA//8AAP//AAD///////8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD/",
+        "mask": "AQEBAQABAQEBAQEBAAEBAQEBAQEBAQEBAQEBAQEB"
+      }
+    },
+    {
+      "name": "ignore-mask",
+      "width": 6,
+      "height": 6,
+      "left": "PxcL/9ALzf+0Ckf/XNz3/+VkFf/2dMj/oyLy//0teP+m9pD/ZI5F/4/UO/8sTzv/KafU/xvuqf/xEc3/I2Zu/4d+Gf/Qdq7/nVxW//uCfP84KyL/RYiu/8/pM//tstf/Peyw/3hfzf8jln//8lDr/x3Mwv9v+o3/HUOg/0v7av+NWNr/ryPM/1JZqf+L+pH/",
+      "right": "PxcL/9ALzf+0Ckf/XNz3/+VkFf/2dMj/oyLy/wAAAP+m9pD/ZI5F/4/UO/8sTzv/KafU///////xEc3/I2Zu/4d+Gf/Qdq7/nVxW//uCfP84KyL/RYiu/8/pM//tstf/Peyw/3hfzf8jln//8lDr/wAAAP9v+o3/HUOg/0v7av+NWNr/ryPM/1JZqf+L+pH/",
+      "ignoreMask": "AAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAA",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true,
+        "ignoreMask": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 1,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "24": 0,
+          "25": 0,
+          "26": 0,
+          "27": 0,
+          "28": 1,
+          "29": 0,
+          "30": 0,
+          "31": 0,
+          "32": 0,
+          "33": 0,
+          "34": 0,
+          "35": 0
+        }
+      },
+      "expected": {
+        "mismatchCount": 1,
+        "diffPixels": 1,
+        "aaExcludedCount": 0,
+        "comparedPixels": 34,
+        "ignoredPixels": 2,
+        "output": "//////////////////////////////////////////////////////////////////////8AAP//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+        "mask": "AAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      }
+    },
+    {
+      "name": "window-size-2",
+      "width": 7,
+      "height": 7,
+      "left": "QP/k/y+1R/8EM13/72bQ/6roXv+f/O//oADc/57hL//TYY7/D6hx/29h3f89SHX/ut/Q/5JBj/+Jotf/IF/a/4EJBv9p93//inj9/6CQ7/+wwSH/08dD/xQ07/+icf7/w5RW/yEGWv843R7/vJI1/wM2Xf/NC0//2rNb/0CF4f/ZNlL/aej4/26uVP+zNQT/LiAb/6p6cf+p9fr/jtkW/3ilbP/kShn/CX0E/z9BuP+Kj7//u/om/0AmG//BL6P/TpHl/w==",
+      "right": "QP/k/y+1R/8EM13/72bQ/6roXv+f/O//oADc/57hL////////////29h3f89SHX/ut/Q/5JBj/+Jotf//////4EJBv9p93//inj9/6CQ7/+wwSH/08dD/xQ07/+icf7/w5RW/yEGWv843R7/vJI1/wM2Xf/NC0//2rNb/0CF4f/ZNlL/aej4/26uVP+zNQT/LiAb/6p6cf+p9fr/jtkW////////////CX0E/z9BuP+Kj7//u/om/0AmG///////TpHl/w==",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true,
+        "windowSize": 2
+      },
+      "expected": {
+        "mismatchCount": 3,
+        "diffPixels": 6,
+        "aaExcludedCount": 0,
+        "comparedPixels": 49,
+        "ignoredPixels": 0,
+        "output": "////////////////////////////////////////////AAD//wAA/////////////////////////////wAA//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////8AAP//AAD/////////////////////////////AAD//////w==",
+        "mask": "AAAAAAAAAAABAQAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAAAAAAABAA=="
+      }
+    },
+    {
+      "name": "threshold-sensitive-low",
+      "width": 1,
+      "height": 1,
+      "left": "evFu/w==",
+      "right": "PuF9/w==",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.05,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 1,
+        "diffPixels": 1,
+        "aaExcludedCount": 0,
+        "comparedPixels": 1,
+        "ignoredPixels": 0,
+        "output": "/wAA/w==",
+        "mask": "AQ=="
+      }
+    },
+    {
+      "name": "threshold-sensitive-default",
+      "width": 1,
+      "height": 1,
+      "left": "evFu/w==",
+      "right": "PuF9/w==",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 0,
+        "diffPixels": 0,
+        "aaExcludedCount": 0,
+        "comparedPixels": 1,
+        "ignoredPixels": 0,
+        "output": "/////w==",
+        "mask": "AA=="
+      }
+    },
+    {
+      "name": "transparent-checkerboard-sensitive",
+      "width": 1,
+      "height": 1,
+      "left": "lw1bMA==",
+      "right": "o4lsOA==",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 1,
+        "diffPixels": 1,
+        "aaExcludedCount": 0,
+        "comparedPixels": 1,
+        "ignoredPixels": 0,
+        "output": "/wAA/w==",
+        "mask": "AQ=="
+      }
+    },
+    {
+      "name": "transparent-checkerboard-sensitive-white",
+      "width": 1,
+      "height": 1,
+      "left": "lw1bMA==",
+      "right": "o4lsOA==",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": false
+      },
+      "expected": {
+        "mismatchCount": 0,
+        "diffPixels": 0,
+        "aaExcludedCount": 0,
+        "comparedPixels": 1,
+        "ignoredPixels": 0,
+        "output": "/////w==",
+        "mask": "AA=="
+      }
+    },
+    {
+      "name": "fully-transparent-colors",
+      "width": 3,
+      "height": 2,
+      "left": "Qee9AF/BUwBzgu8Ab22mAIQWnADFPpUA",
+      "right": "Qf5sAAqAwQD2kWMAaWHhAKsa6QB2z0AA",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 0,
+        "diffPixels": 0,
+        "aaExcludedCount": 0,
+        "comparedPixels": 6,
+        "ignoredPixels": 0,
+        "output": "////////////////////////////////",
+        "mask": "AAAAAAAA"
+      }
+    },
+    {
+      "name": "aa-excluded",
+      "width": 5,
+      "height": 5,
+      "left": "AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/gICA////////////AAAA/wAAAP////////////////8AAAD/AAAA/////////////////w==",
+      "right": "AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA////////////AAAA/wAAAP8AAAD///////////8AAAD/AAAA/wAAAP///////////w==",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 2,
+        "diffPixels": 2,
+        "aaExcludedCount": 1,
+        "comparedPixels": 25,
+        "ignoredPixels": 0,
+        "output": "////////////////////////////////////////////////////////////////AP8A////////////////////////AAD///////////////////////8AAP///////////w==",
+        "mask": "AAAAAAAAAAAAAAAAAgAAAAABAAAAAAEAAA=="
+      }
+    },
+    {
+      "name": "aa-included",
+      "width": 5,
+      "height": 5,
+      "left": "AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/gICA////////////AAAA/wAAAP////////////////8AAAD/AAAA/////////////////w==",
+      "right": "AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA////////////AAAA/wAAAP8AAAD///////////8AAAD/AAAA/wAAAP///////////w==",
+      "ignoreMask": "",
+      "options": {
+        "threshold": 0.1,
+        "includeAA": true,
+        "alpha": 0,
+        "aaColor": [
+          0,
+          255,
+          0
+        ],
+        "diffColor": [
+          255,
+          0,
+          0
+        ],
+        "diffColorAlt": [
+          255,
+          0,
+          0
+        ],
+        "diffMask": false,
+        "checkerboard": true
+      },
+      "expected": {
+        "mismatchCount": 3,
+        "diffPixels": 3,
+        "aaExcludedCount": 0,
+        "comparedPixels": 25,
+        "ignoredPixels": 0,
+        "output": "/////////////////////////////////////////////////////////////////wAA////////////////////////AAD///////////////////////8AAP///////////w==",
+        "mask": "AAAAAAAAAAAAAAAAAQAAAAABAAAAAAEAAA=="
+      }
+    }
+  ]
+}
